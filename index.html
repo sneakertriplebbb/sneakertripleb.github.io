@@ -130,7 +130,7 @@
         .products {
             display: grid;
             gap: 25px;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         }
 
         .product-card {
@@ -667,9 +667,7 @@
         <button class="checkout-btn" id="checkout-btn">Proceder al pago</button>
     </div>
 
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/78590128" class="whatsapp-btn">📱 Escríbenos</a>
-
+   
     <!-- FOOTER -->
     <style>
    .footer {
@@ -712,42 +710,42 @@
         // Base de datos (clandistina por que son probles y lo quieren pagar un dominio) 
         // --------------------------------------------------------------
         const products = {
-            1: { id: 1, name: "argollas Arracadas", price: 3.50, image: "venta/argollas_arracadas_de_cristales2.jpg", additionalImages: ["venta/cristales1.jpg"], description: "argollas Arracadas de cristales." },
-            2: { id: 2, name: "Aritos de fresa", price: 2.75, image: "venta/Aritos_enchapados_de_fresa.jpg", description: "Aritos de fresa enchapados." },
-            3: { id: 3, name: "colgantes para telefonos", price: 1.00, image: "venta/charm_flores1.jpg", additionalImages: ["venta/charm_flores2.jpg","venta/charm_flores3.jpg"], description: "flores personalizadas para celulares." },
-            4: { id: 4, name: "collar de serpiente", price: 3.50, image: "venta/collar_con_serpiente2.jpg", additionalImages: ["venta/collar_con_serpiente1.jpg"], description: "collares de serpiente." },
-            5: { id: 5, name: "pulseras de corazon", price: 5.00, image: "venta/collar_corazones_compartidos1.jpg", additionalImages: ["venta/collar_corazones_compartidos2.jpg"], description: "pulseras para parejas." },
-            6: { id: 6, name: "collares de araña", price: 2.50, image: "venta/collar_de_araña.jpg", description: "collar de araña." },
-            7: { id: 7, name: "collar blanco y negro", price: 3.00, image: "venta/collar_blanco_y_negro1.jpg", additionalImages: ["venta/collar_blanco_y_negro2.jpg"], description: "collar blanco y negro." },
-            8: { id: 8, name: "collares de rosas", price: 1.25, image: "venta/collar_con_rosa1.jpg", additionalImages: ["venta/collar_con_rosa2.jpg"], description: "collares de rosas para eventos y regalos." },
-            9: { id: 9, name: "pullseras con estilo coquette", price: 3.00, image: "venta/collar_coquette1.jpg", additionalImages: ["venta/collar_coquette2.jpg","venta/collar_coquette3.jpg"], description: "pullseras con estilo coquette." },
-            10: { id: 10, name: "collares de Orquideas", price: 8.00, image: "venta/orquidea_negra1.jpg", additionalImages: ["venta/orquidea_negra_y_morada1.jpg","venta/orquidea_negra2.jpg","venta/orquidea_Verde1.jpg","venta/orquidea_Verde2.jpg","venta/orquidea_con_cadena_de_acero2.jpg"], description: "orquídea negra con cadena artesanal, orquídea de cadena de acero $9.00." },
-            11: { id: 11, name: "collares de cerezas", price: 2.75, image: "venta/collar_de_cereza1.jpg", additionalImages: ["venta/collar_de_cereza2.jpg"], description: "collares de cerezas." },
-            12: { id: 12, name: "collar de conchita", price: 2.75, image: "venta/collar_de_gonchita.jpg", description: "collar de conchita para ir a la playa." },
-            13: { id: 13, name: "collar de libélula", price: 2.75, image: "venta/collar_de_libelula1.jpg", additionalImages: ["venta/collar_de_libelula2.jpg"], description: "collar de libélula." },
-            14: { id: 14, name: "collar de perlas trenzado", price: 3.00, image: "venta/collar_de_perlas_trensado.jpg", description: "collar con estilo de perlas trenzado. Elegante." },
-            15: { id: 15, name: "collar de perlas", price: 3.50, image: "venta/collar_de_perlas1.jpg", additionalImages: ["venta/collar_de_perlas2.jpg"], description: "collar con perlas blancas." },
-            16: { id: 16, name: "collares con perlas de pluma", price: 3.50, image: "venta/collar_unisex_perlas_con_pluma1.jpg", additionalImages: ["venta/collar_unisex_perlas_con_pluma2.jpg","venta/collar_unisex_perlas_con_pluma3.jpg"], description: "collar con perlas y pluma." },
-            17: { id: 17, name: "collar de tulipán", price: 2.50, image: "venta/collar_de_tulipan.jpg", description: "collar de tulipán, con flores de diferente color cada una." },
-            18: { id: 18, name: "collar de esposas", price: 2.75, image: "venta/collar_esposas_de_acero.jpg", description: "collar con cadena de esposas para parejas." },
-            19: { id: 19, name: "collar de hello kitty", price: 2.75, image: "venta/collar_hello_kitty.jpg", description: "collar de hello kitty, 2 pares por 5.50." },
-            20: { id: 20, name: "collar luna vintage", price: 2.75, image: "venta/collar_luna_vintage.jpg", description: "collar de luna con estilo vintage." },
-            21: { id: 21, name: "collares de piedra picada", price: 3.50, image: "venta/collar_piedra_picada.jpg", additionalImages: ["venta/collar_piedra_picada2.jpg"], description: "collar con piedra picada." },
-            22: { id: 22, name: "collar tulipán trenzado", price: 3.00, image: "venta/collar_tulipan_trensado1.jpg", description: "collar de tulipán trenzado." },
-            23: { id: 23, name: "collar de tulipán", price: 3.00, image: "venta/collar_tulipan.jpg", description: "collar de tulipán rojo y rosado." },
-            24: { id: 24, name: "collar y aritos", price: 5.00, image: "venta/conjunto_campanita1.jpg", additionalImages: ["venta/conjunto_flores_campanita2.jpg"], description: "conjunto flor campanita: collar $3.00, aritos $2.00 (se venden por separado)." },
-            25: { id: 25, name: "collar y aritos de fresa", price: 3.50, image: "venta/conjunto_fresa.jpg", description: "conjunto de collar y aritos de fresa $5.50 el par, aritos solos $2.00." },
-            26: { id: 26, name: "pulsera y aritos de tulipán", price: 2.00, image: "venta/conjunto_tulipan.jpg", description: "pulsera y aritos de tulipán $3.00, aritos o pulsera solos $2.50." },
-            27: { id: 27, name: "pulseras con estrellas", price: 3.00, image: "venta/estrellas_compartidas.jpg", description: "conjunto de estrellas para compartir." },
-            28: { id: 28, name: "collar estilo hawaiana", price: 2.00, image: "venta/flor_hawaiana1.jpg", additionalImages: ["venta/flor_hawaiana2.jpg","venta/flor_hawaiana3.jpg","venta/flor_hawaiana4.jpg"], description: "collares con estilo de flores hawaianas." },
-            29: { id: 29, name: "collar de perlas con flores", price: 2.50, image: "venta/perlas_con_flores1.jpg", additionalImages: ["venta/perlas_con_flores2.jpg"], description: "collar de perlas con flores." },
-            30: { id: 30, name: "pulsera de perlas trenzadas", price: 3.00, image: "venta/perlas_trensadas_de_flores1.jpg", additionalImages: ["venta/perlas_trensadas_de_flores2.jpg"], description: "pulsera de perlas trenzadas con temática de flores de jardín." },
-            31: { id: 31, name: "pulsera de calavera", price: 2.50, image: "venta/pulcera_calaveras.jpg", description: "pulsera de calavera." },
-            32: { id: 32, name: "pulsera de estrella trenzada", price: 2.50, image: "venta/pulcera_estrella_trensadas1.jpg", additionalImages: ["venta/pulcera_estrella_trensadas2.jpg","venta/pulcera_estrella_trensadas3.jpg","venta/pulcera_estrella_trensadas4.jpg","venta/pulcera_estrella_trensadas5.jpg"], description: "pulsera de estrellas trenzadas, perfecta para regalos." },
-            33: { id: 33, name: "pulsera blanco y rosado", price: 2.00, image: "venta/pulcera_rosa.jpg", description: "pulsera blanco y rosado." },
-            34: { id: 34, name: "pulsera blanca trenzada", price: 2.00, image: "venta/pulcera_trensada1.jpg", additionalImages: ["venta/pulcera_trensada2.jpg"], description: "pulsera con perlas blancas trenzadas." },
-            35: { id: 35, name: "pulseras para compartir", price: 3.00, image: "venta/pulceras_compartidas2.jpg", additionalImages: ["venta/pulceras_compartidas1.jpg"], description: "pulseras de corazón para parejas." },
-            36: { id: 36, name: "pulseras de corazón", price: 3.00, image: "venta/pulceras_corazon2.jpg", additionalImages: ["venta/pulceras_corazon1.jpg"], description: "pulseras de corazón para compartir." },
+            1: { id: 1, name: "fila", price: 10.00, image: "venta/fila.jpg", additionalImages: ["venta/fil2.jpg","venta/fil3.jpg"], description: "talla 38" },
+            2: { id: 2, name: "", price: 2.75, image: "venta/t1.jpg", description: "talla37" },
+            //3: { id: 3, name: "colgantes para telefonos", price: 1.00, image: "venta/charm_flores1.jpg", additionalImages: ["venta/charm_flores2.jpg","venta/charm_flores3.jpg"], description: "flores personalizadas para celulares." },
+           // 4: { id: 4, name: "collar de serpiente", price: 3.50, image: "venta/collar_con_serpiente2.jpg", additionalImages: ["venta/collar_con_serpiente1.jpg"], description: "collares de serpiente." },
+            //5: { id: 5, name: "pulseras de corazon", price: 5.00, image: "venta/collar_corazones_compartidos1.jpg", additionalImages: ["venta/collar_corazones_compartidos2.jpg"], description: "pulseras para parejas." },
+            //6: { id: 6, name: "collares de araña", price: 2.50, image: "venta/collar_de_araña.jpg", description: "collar de araña." },
+           // 7: { id: 7, name: "collar blanco y negro", price: 3.00, image: "venta/collar_blanco_y_negro1.jpg", additionalImages: ["venta/collar_blanco_y_negro2.jpg"], description: "collar blanco y negro." },
+           // 8: { id: 8, name: "collares de rosas", price: 1.25, image: "venta/collar_con_rosa1.jpg", additionalImages: ["venta/collar_con_rosa2.jpg"], description: "collares de rosas para eventos y regalos." },
+            //9: { id: 9, name: "pullseras con estilo coquette", price: 3.00, image: "venta/collar_coquette1.jpg", additionalImages: ["venta/collar_coquette2.jpg","venta/collar_coquette3.jpg"], description: "pullseras con estilo coquette." },
+            //10: { id: 10, name: "collares de Orquideas", price: 8.00, image: "venta/orquidea_negra1.jpg", additionalImages: ["venta/orquidea_negra_y_morada1.jpg","venta/orquidea_negra2.jpg","venta/orquidea_Verde1.jpg","venta/orquidea_Verde2.jpg","venta/orquidea_con_cadena_de_acero2.jpg"], description: "orquídea negra con cadena artesanal, orquídea de cadena de acero $9.00." },
+           // 11: { id: 11, name: "collares de cerezas", price: 2.75, image: "venta/collar_de_cereza1.jpg", additionalImages: ["venta/collar_de_cereza2.jpg"], description: "collares de cerezas." },
+            //12: { id: 12, name: "collar de conchita", price: 2.75, image: "venta/collar_de_gonchita.jpg", description: "collar de conchita para ir a la playa." },
+           // 13: { id: 13, name: "collar de libélula", price: 2.75, image: "venta/collar_de_libelula1.jpg", additionalImages: ["venta/collar_de_libelula2.jpg"], description: "collar de libélula." },
+           // 14: { id: 14, name: "collar de perlas trenzado", price: 3.00, image: "venta/collar_de_perlas_trensado.jpg", description: "collar con estilo de perlas trenzado. Elegante." },
+            //15: { id: 15, name: "collar de perlas", price: 3.50, image: "venta/collar_de_perlas1.jpg", additionalImages: ["venta/collar_de_perlas2.jpg"], description: "collar con perlas blancas." },
+           // 16: { id: 16, name: "collares con perlas de pluma", price: 3.50, image: "venta/collar_unisex_perlas_con_pluma1.jpg", additionalImages: ["venta/collar_unisex_perlas_con_pluma2.jpg","venta/collar_unisex_perlas_con_pluma3.jpg"], description: "collar con perlas y pluma." },
+           // 17: { id: 17, name: "collar de tulipán", price: 2.50, image: "venta/collar_de_tulipan.jpg", description: "collar de tulipán, con flores de diferente color cada una." },
+           // 18: { id: 18, name: "collar de esposas", price: 2.75, image: "venta/collar_esposas_de_acero.jpg", description: "collar con cadena de esposas para parejas." },
+           // 19: { id: 19, name: "collar de hello kitty", price: 2.75, image: "venta/collar_hello_kitty.jpg", description: "collar de hello kitty, 2 pares por 5.50." },
+           // 20: { id: 20, name: "collar luna vintage", price: 2.75, image: "venta/collar_luna_vintage.jpg", description: "collar de luna con estilo vintage." },
+           // 21: { id: 21, name: "collares de piedra picada", price: 3.50, image: "venta/collar_piedra_picada.jpg", additionalImages: ["venta/collar_piedra_picada2.jpg"], description: "collar con piedra picada." },
+           // 22: { id: 22, name: "collar tulipán trenzado", price: 3.00, image: "venta/collar_tulipan_trensado1.jpg", description: "collar de tulipán trenzado." },
+           // 23: { id: 23, name: "collar de tulipán", price: 3.00, image: "venta/collar_tulipan.jpg", description: "collar de tulipán rojo y rosado." },
+           // 24: { id: 24, name: "collar y aritos", price: 5.00, image: "venta/conjunto_campanita1.jpg", additionalImages: ["venta/conjunto_flores_campanita2.jpg"], description: "conjunto flor campanita: collar $3.00, aritos $2.00 (se venden por separado)." },
+           // 25: { id: 25, name: "collar y aritos de fresa", price: 3.50, image: "venta/conjunto_fresa.jpg", description: "conjunto de collar y aritos de fresa $5.50 el par, aritos solos $2.00." },
+            //26: { id: 26, name: "pulsera y aritos de tulipán", price: 2.00, image: "venta/conjunto_tulipan.jpg", description: "pulsera y aritos de tulipán $3.00, aritos o pulsera solos $2.50." },
+           // 27: { id: 27, name: "pulseras con estrellas", price: 3.00, image: "venta/estrellas_compartidas.jpg", description: "conjunto de estrellas para compartir." },
+           // 28: { id: 28, name: "collar estilo hawaiana", price: 2.00, image: "venta/flor_hawaiana1.jpg", additionalImages: ["venta/flor_hawaiana2.jpg","venta/flor_hawaiana3.jpg","venta/flor_hawaiana4.jpg"], description: "collares con estilo de flores hawaianas." },
+           // 29: { id: 29, name: "collar de perlas con flores", price: 2.50, image: "venta/perlas_con_flores1.jpg", additionalImages: ["venta/perlas_con_flores2.jpg"], description: "collar de perlas con flores." },
+           // 30: { id: 30, name: "pulsera de perlas trenzadas", price: 3.00, image: "venta/perlas_trensadas_de_flores1.jpg", additionalImages: ["venta/perlas_trensadas_de_flores2.jpg"], description: "pulsera de perlas trenzadas con temática de flores de jardín." },
+           // 31: { id: 31, name: "pulsera de calavera", price: 2.50, image: "venta/pulcera_calaveras.jpg", description: "pulsera de calavera." },
+           // 32: { id: 32, name: "pulsera de estrella trenzada", price: 2.50, image: "venta/pulcera_estrella_trensadas1.jpg", additionalImages: ["venta/pulcera_estrella_trensadas2.jpg","venta/pulcera_estrella_trensadas3.jpg","venta/pulcera_estrella_trensadas4.jpg","venta/pulcera_estrella_trensadas5.jpg"], description: "pulsera de estrellas trenzadas, perfecta para regalos." },
+          //  33: { id: 33, name: "pulsera blanco y rosado", price: 2.00, image: "venta/pulcera_rosa.jpg", description: "pulsera blanco y rosado." },
+           // 34: { id: 34, name: "pulsera blanca trenzada", price: 2.00, image: "venta/pulcera_trensada1.jpg", additionalImages: ["venta/pulcera_trensada2.jpg"], description: "pulsera con perlas blancas trenzadas." },
+          //  35: { id: 35, name: "pulseras para compartir", price: 3.00, image: "venta/pulceras_compartidas2.jpg", additionalImages: ["venta/pulceras_compartidas1.jpg"], description: "pulseras de corazón para parejas." },
+            //36: { id: 36, name: "pulseras de corazón", price: 3.00, image: "venta/pulceras_corazon2.jpg", additionalImages: ["venta/pulceras_corazon1.jpg"], description: "pulseras de corazón para compartir." },
             //37: { id: 37, name: "pulseras de cereza", price: 3.00, image: "venta/pulceras_de_cereza.jpg", description: "pulseras de cereza." },
             //38: { id: 38, name: "pulseras de tulipanes", price: 3.00, image: "venta/tulipanes_compartidos1.jpg", additionalImages: ["venta/tulipanes_compartidos2.jpg"], description: "pulseras con temática de tulipanes para compartir en pareja." },
             //39: { id: 39, name: "pulsera de perlas mixtas", price: 2.75, image: "venta/pulceras_de_cristales1.jpg", additionalImages: ["venta/pulceras_de_cristales6.jpg","venta/pulceras_de_cristales3.jpg","venta/pulceras_de_cristales4.jpg","venta/pulceras_de_cristales5.jpg","venta/pulceras_de_cristales7.jpg"], description: "pulseras de perlitas y cristales." },
@@ -1000,6 +998,20 @@
         // Inicializar
         renderProducts();
         updateCart();
+
+        // Modificar el checkout para redirigir a la página de checkout
+checkoutBtn.addEventListener('click', () => {
+    if (cart.length === 0) {
+        alert('Tu carrito está vacío');
+        return;
+    }
+    
+    // Guardar el carrito en sessionStorage para pasarlo a la página de checkout
+    sessionStorage.setItem('checkoutCart', JSON.stringify(cart));
+    
+    // Redirigir a la página de checkout
+    window.location.href = 'checkout.html';
+});
     </script>
 </body>
 </html>
